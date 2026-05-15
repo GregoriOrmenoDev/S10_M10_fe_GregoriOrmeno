@@ -1,0 +1,232 @@
+:host {
+  display: block;
+  background: #0f0c29;
+  min-height: 100vh;
+}
+
+.titulo {
+  text-align: center;
+  margin: 0;
+  padding: 40px 0 20px;
+  font-size: 32px;
+  font-weight: 800;
+  color: white;
+  background: #0f0c29;
+}
+
+.titulo::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: #7c3aed;
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 5px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 40px;
+  padding: 20px 70px 80px;
+  background: #0f0c29;
+}
+
+/* FORM CARD */
+.formulario {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 28px;
+  border-radius: 16px;
+}
+
+.formulario h3 {
+  margin-bottom: 22px;
+  color: #e0e7ff;
+  font-size: 18px;
+}
+
+/* CAMPO */
+.campo {
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.campo label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #a78bfa;
+  margin-bottom: 5px;
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.06);
+  color: white;
+  transition: 0.3s;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+input::placeholder {
+  color: #4b5563;
+}
+
+input:focus {
+  border-color: #7c3aed;
+  background: rgba(124,58,237,0.1);
+  box-shadow: 0 0 0 3px rgba(124,58,237,0.25);
+  outline: none;
+}
+
+/* VALIDACIÓN VISUAL */
+input.input-invalido {
+  border-color: #ef4444;
+  background: rgba(239,68,68,0.08);
+  box-shadow: 0 0 0 3px rgba(239,68,68,0.15);
+}
+
+input.input-valido {
+  border-color: #10b981;
+  background: rgba(16,185,129,0.08);
+  box-shadow: 0 0 0 3px rgba(16,185,129,0.15);
+}
+
+/* MENSAJES DE ERROR */
+.error {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #f87171;
+  font-weight: 500;
+}
+
+/* BOTÓN SUBMIT */
+button[type="submit"] {
+  width: 100%;
+  padding: 13px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #7c3aed, #6366f1);
+  color: white;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 6px;
+}
+
+button[type="submit"]:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(124,58,237,0.5);
+}
+
+button[type="submit"]:disabled {
+  background: #374151;
+  color: #6b7280;
+  cursor: not-allowed;
+}
+
+/* BOTÓN CANCELAR */
+.btn-cancelar {
+  width: 100%;
+  padding: 11px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.15);
+  background: transparent;
+  color: #9ca3af;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 8px;
+}
+
+.btn-cancelar:hover {
+  border-color: #7c3aed;
+  color: #a78bfa;
+}
+
+/* TABLA */
+.lista {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 28px;
+  border-radius: 16px;
+}
+
+.lista h3 {
+  margin-bottom: 20px;
+  color: #e0e7ff;
+  font-size: 18px;
+}
+
+.sin-datos {
+  text-align: center;
+  color: #4b5563;
+  font-style: italic;
+  margin-top: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  padding: 12px;
+  color: #6b7280;
+  font-size: 13px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+td {
+  padding: 14px 12px;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  color: #d1d5db;
+  font-size: 14px;
+}
+
+.badge {
+  background: rgba(124,58,237,0.25);
+  color: #a78bfa;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* BOTONES ACCIONES */
+td button {
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  margin-right: 6px;
+  transition: 0.2s;
+}
+
+td button:first-child {
+  background: rgba(16,185,129,0.2);
+  color: #10b981;
+  border: 1px solid rgba(16,185,129,0.3);
+}
+
+td button:last-child {
+  background: rgba(239,68,68,0.2);
+  color: #ef4444;
+  border: 1px solid rgba(239,68,68,0.3);
+}
+
+td button:hover {
+  opacity: 0.8;
+  transform: translateY(-1px);
+}

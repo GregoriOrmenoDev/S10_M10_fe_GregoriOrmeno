@@ -1,0 +1,38 @@
+#benefits {
+  background: linear-gradient(135deg, #1e1b4b, #312e81);
+  padding: 80px 70px;
+}
+
+#benefits h2 {
+  color: white;
+  font-size: 32px;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.benefits-list {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.benefit-item {
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.1);
+  color: #e0e7ff;
+  margin: 0;
+  padding: 18px 24px;
+  border-radius: 12px;
+  border-left: 4px solid #7c3aed;
+  font-size: 16px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.benefit-item:hover {
+  background: rgba(124,58,237,0.2);
+  transform: translateX(6px);
+}

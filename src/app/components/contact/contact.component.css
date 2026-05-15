@@ -1,0 +1,99 @@
+#contact {
+  background: #0f0c29;
+  padding: 80px 70px;
+}
+
+.titulo {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 40px;
+}
+
+form {
+  width: 480px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.campo label {
+  color: #c4b5fd;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.15);
+  background: rgba(255,255,255,0.07);
+  color: white;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: 0.3s;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #6b7280;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 3px rgba(124,58,237,0.3);
+}
+
+textarea {
+  height: 110px;
+  resize: none;
+}
+
+/* Validaciones */
+input.ng-invalido, textarea.ng-invalido {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 3px rgba(239,68,68,0.2);
+}
+
+input.ng-valido, textarea.ng-valido {
+  border-color: #10b981;
+  box-shadow: 0 0 0 3px rgba(16,185,129,0.2);
+}
+
+small {
+  color: #f87171;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+button[type="submit"] {
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #7c3aed, #6366f1);
+  color: white;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 4px;
+}
+
+button[type="submit"]:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(124,58,237,0.5);
+}
+
+button[type="submit"]:disabled {
+  background: #4b5563;
+  cursor: not-allowed;
+}
